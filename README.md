@@ -154,9 +154,10 @@ Both checks fail closed: they can only turn an answer into a refusal.
 ## How to run it
 
 ```bash
-git clone <this repo> && cd rag-ev-hardware-kb
+git clone https://github.com/maharshibandari/rag-ev-hardware-knowledge-base
+cd rag-ev-hardware-knowledge-base
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements-dev.txt   # runtime deps plus pytest, for `make test`
 
 make corpus     # download the 25 public documents (~27 MB, needs network)
 make build      # ingest and index: ~16 s, ~190 MB peak RSS
