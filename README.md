@@ -1,5 +1,18 @@
 # EV Hardware Knowledge Base (RAG)
 
+![The CLI answering with citations, then refusing an out-of-scope question](docs/demo.png)
+
+[![CI](https://github.com/maharshibandari/rag-ev-hardware-knowledge-base/actions/workflows/ci.yml/badge.svg)](https://github.com/maharshibandari/rag-ev-hardware-knowledge-base/actions/workflows/ci.yml) ![MIT licence](https://img.shields.io/badge/license-MIT-blue) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+
+| | |
+| --- | --- |
+| **What it is** | Retrieval-augmented question answering over 25 public EV charging hardware documents, with a citation for every sentence and an explicit refusal when the documents do not cover the question. |
+| **Headline result** | Recall@1 0.441, recall@5 0.853, MRR 0.714, citation accuracy 0.765; refusal accuracy 0.875 on 8 unanswerable questions with zero false refusals on 34 answerable ones. |
+| **Stack** | Python 3.10+, numpy and pypdf. CPU only, no GPU, no API key, no model download. |
+| **Tests** | 35 pytest tests; GitHub Actions CI runs them without network or corpus. |
+| **Where to start** | [How to run it](#how-to-run-it) - fetch the corpus, build the index, ask a question. |
+
+
 A retrieval-augmented question answering system over 25 public documents about
 EV charging hardware: connectors and charging standards, on-board chargers, DC
 fast charging stations, battery management systems, thermal management, power
@@ -7,8 +20,6 @@ electronics and wireless charging.
 
 Ask a question, get an answer built from the documents with a citation for
 every sentence, or an explicit refusal when the documents do not cover it.
-
-![CLI answering with citations, then refusing an out-of-scope question](docs/demo.png)
 
 Runs on a CPU, with no GPU, no API key and no model download. Peak memory while
 building the index on a 2 GB machine: **191 MB**. Query latency: **2.1 ms median**.
@@ -321,7 +332,8 @@ tests/          35 tests, synthetic corpus, no network
 eval/           dev and eval question sets, results
 docs/           architecture notes, demo image
 scripts/        corpus fetch, index build, demo renderer
-.github/        CI: tests without network, then corpus + index + eval
+.github/        CI: tests without network; corpus + index + eval run from the
+                manual corpus-eval workflow, because public endpoints throttle CI IPs
 ```
 
 ## Licensing
