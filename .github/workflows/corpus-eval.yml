@@ -1,0 +1,48 @@
+name: corpus-eval
+
+# Manual only, on purpose.
+#
+# The full pipeline fetches 11 arXiv PDFs and 14 Wikipedia articles from public
+# endpoints. On a GitHub-hosted runner those endpoints throttle or refuse the
+# datacenter IP (arXiv serves a challenge page instead of the PDF, Wikipedia
+# answers 429), which failed 12 of 25 documents on the first attempt. A red X
+# from someone else's rate limit says nothing about this code, so the run lives
+# here and is started by hand from a network that can fetch the corpus.
+#
+# Locally: make corpus && make build && make eval
+
+on:
+  workflow_dispatch:
+
+jobs:
+  corpus-eval:
+    name: corpus, index and evaluation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Fetch corpus
+        run: python scripts/fetch_corpus.py
+      - name: Build index
+        run: python -m evkb build
+        env:
+          PYTHONPATH: src
+      - name: Calibrate refusal thresholds on the dev split
+        run: python -m evkb calibrate
+        env:
+          PYTHONPATH: src
+      - name: Evaluate on the held-out questions
+        run: python -m evkb eval --questions eval/questions.jsonl
+        env:
+          PYTHONPATH: src
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: |
+            eval/results.json
+            data/index/build_stats.json
