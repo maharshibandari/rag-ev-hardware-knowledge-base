@@ -1,0 +1,56 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    name: tests (no network, no corpus)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: pip install -r requirements-dev.txt
+      - name: Unit tests
+        run: python -m pytest -q
+
+  pipeline:
+    name: corpus, index and evaluation
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: pip install -r requirements.txt
+      # Fetches 11 arXiv PDFs and 14 Wikipedia articles. This job needs
+      # outbound network access, which is why it is separate from the test job:
+      # a rate-limited API should not make the test suite look broken.
+      - name: Fetch corpus
+        run: python scripts/fetch_corpus.py
+      - name: Build index
+        run: python -m evkb build
+        env:
+          PYTHONPATH: src
+      - name: Calibrate refusal thresholds on the dev split
+        run: python -m evkb calibrate
+        env:
+          PYTHONPATH: src
+      - name: Evaluate on the held-out questions
+        run: python -m evkb eval --questions eval/questions.jsonl
+        env:
+          PYTHONPATH: src
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: |
+            eval/results.json
+            data/index/build_stats.json

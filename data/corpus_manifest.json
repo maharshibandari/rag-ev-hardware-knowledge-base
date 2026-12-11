@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "description": "Public EV charging and battery hardware documents. Fetched by scripts/fetch_corpus.py, not committed.",
+  "documents": [
+    {
+      "doc_id": "arxiv-2609.00822",
+      "title": "A Three-phase and Single-phase Compatible Dual-Mode EV On-Board Charger with Integrated Active Power Decoupling",
+      "kind": "pdf",
+      "file": "pdf/2609.00822v1.pdf",
+      "source_url": "https://arxiv.org/abs/2609.00822v1",
+      "license": "arXiv preprint; copyright remains with the authors (licence on the abstract page)",
+      "sha256": "fba172e0fe01d685d2a2a63b238f986356d01a0c58061b59ef8bf612f986afae"
+    },
+    {
+      "doc_id": "arxiv-2611.16950",
+      "title": "A Modulation Strategy for Bidirectional Integrated Onboard and Wireless EV Charging",
+      "kind": "pdf",
+      "file": "pdf/2611.16950v1.pdf",
+      "source_url": "https://arxiv.org/abs/2611.16950v1",
+      "license": "arXiv preprint; copyright remains with the authors (licence on the abstract page)",
+      "sha256": "f187ffe3efb9f0bebb9dfd1bb47ab863e401b2ac96eff0845e2eadd37f73affc"
+    },
+    {
+      "doc_id": "arxiv-2505.21648",
+      "title": "Design and Analysis of a Grid-connected DC Fast Charging Station for Dhaka-Chittagong Highway",
+      "kind": "pdf",
+      "file": "pdf/2505.21648v1.pdf",
+      "source_url": "https://arxiv.org/abs/2505.21648v1",
+      "license": "arXiv preprint; copyright remains with the authors (licence on the abstract page)",
+      "sha256": "f996f90f71dd7343a57c8cf30369a01ca88b0f4432b567be6016805f560ac47c"
+    },
+    {
+      "doc_id": "arxiv-2201.11346",
+      "title": "Design of Battery Management System for Residential Applications",
+      "kind": "pdf",
+      "file": "pdf/2201.11346v1.pdf",
+      "source_url": "https://arxiv.org/abs/2201.11346v1",
+      "license": "arXiv preprint; copyright remains with the authors (licence on the abstract page)",
+      "sha256": "428b05c47f419815598fb01a4d34d0ee73753cad16cc305cb571d110f31228c8"
+    },
+    {
+      "doc_id": "arxiv-2507.21300",
+      "title": "Simultaneous improvement of control and estimation for battery management systems",
+      "kind": "pdf",
+      "file": "pdf/2507.21300v3.pdf",
+      "source_url": "https://arxiv.org/abs/2507.21300v3",
+      "license": "arXiv preprint; copyright remains with the authors (licence on the abstract page)",
+      "sha256": "6bd80ff14326712244355020a8435bc02ee62511c193052268554f7038b7b698"
+    },
+    {
+      "doc_id": "arxiv-2609.13506",
+      "title": "nBMS, a Neuromorphic Battery Management System with a Silicon-Validated Spiking State-of-Charge Core for eVTOL Aircraft",
+      "kind": "pdf",
+      "file": "pdf/2609.13506v1.pdf",
+      "source_url": "https://arxiv.org/abs/2609.13506v1",
+      "license": "arXiv preprint; copyright remains with the authors (licence on the abstract page)",
+      "sha256": "cd7c3178193f96275c251f8066b08e52e3e9339ef551d6061b84373bdfc37dce"
+    },
+    {
+      "doc_id": "arxiv-2412.00999",
+      "title": "A Compact Hybrid Battery Thermal Management System for Enhanced Cooling",
+      "kind": "pdf",
+      "file": "pdf/2412.00999v1.pdf",
+      "source_url": "https://arxiv.org/abs/2412.00999v1",
+      "license": "arXiv preprint; copyright remains with the authors (licence on the abstract page)",
+      "sha256": "3116000820bfd1f41ab9277405b02d296818c697f297ac4b05a8cecf3a773aae"
+    },
+    {
+      "doc_id": "arxiv-2308.03056",
+      "title": "Optimal battery thermal management for electric vehicles with battery degradation minimization",
+      "kind": "pdf",
+      "file": "pdf/2308.03056v1.pdf",
+      "source_url": "https://arxiv.org/abs/2308.03056v1",
+      "license": "arXiv preprint; copyright remains with the authors (licence on the abstract page)",
+      "sha256": "58938334c211d69b96e170c66c5f8ad3029435765e60f91151fc9f705fc47812"
+    },
+    {
+      "doc_id": "arxiv-2405.11131",
+      "title": "Gallium Nitride (GaN) based High-Power Multilevel H-Bridge Inverter for Wireless Power Transfer of Electric Vehicles",
+      "kind": "pdf",
+      "file": "pdf/2405.11131v1.pdf",
+      "source_url": "https://arxiv.org/abs/2405.11131v1",
+      "license": "arXiv preprint; copyright remains with the authors (licence on the abstract page)",
+      "sha256": "f006065d9fe13beee0dcde2c0b358d4195d11e670444294974ef367258756f1e"
+    },
+    {
+      "doc_id": "arxiv-2205.10292",
+      "title": "QEVSEC: Quick Electric Vehicle SEcure Charging via Dynamic Wireless Power Transfer",
+      "kind": "pdf",
+      "file": "pdf/2205.10292v3.pdf",
+      "source_url": "https://arxiv.org/abs/2205.10292v3",
+      "license": "arXiv preprint; copyright remains with the authors (licence on the abstract page)",
+      "sha256": "7010efc48155e6c08a9e3ba288a3232f2a8c05889ea78c8b743314e358f0590e"
+    },
+    {
+      "doc_id": "arxiv-2208.07986",
+      "title": "Vehicle Electrification Solutions: review and open challenges",
+      "kind": "pdf",
+      "file": "pdf/2208.07986v2.pdf",
+      "source_url": "https://arxiv.org/abs/2208.07986v2",
+      "license": "arXiv preprint; copyright remains with the authors (licence on the abstract page)",
+      "sha256": "4f89ae406dcb2740cf5eb4ee13e390bc9ecf1357612669ad2cce4127031dfa25"
+    },
+    {
+      "doc_id": "wiki-combined-charging-system",
+      "title": "Combined Charging System",
+      "kind": "wiki",
+      "file": "wiki/combined-charging-system.txt",
+      "wiki_title": "Combined Charging System",
+      "source_url": "https://en.wikipedia.org/wiki/Combined_Charging_System",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "0480003c1905ff2d78f73735e99520cc708ce68cc6533fa6692d3ce9c654e810"
+    },
+    {
+      "doc_id": "wiki-sae-j1772",
+      "title": "SAE J1772",
+      "kind": "wiki",
+      "file": "wiki/sae-j1772.txt",
+      "wiki_title": "SAE J1772",
+      "source_url": "https://en.wikipedia.org/wiki/SAE_J1772",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "da22f0e937e5d18e7b3b4e3de7b3edb89652fe34fedf1d6ea37d59dec577b22c"
+    },
+    {
+      "doc_id": "wiki-chademo",
+      "title": "CHAdeMO",
+      "kind": "wiki",
+      "file": "wiki/chademo.txt",
+      "wiki_title": "CHAdeMO",
+      "source_url": "https://en.wikipedia.org/wiki/CHAdeMO",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "60421fc81a1332c6bbcf9edc54d28c8578b91de1bf6c65653a31c012125b22fd"
+    },
+    {
+      "doc_id": "wiki-type-2-connector",
+      "title": "Type 2 connector",
+      "kind": "wiki",
+      "file": "wiki/type-2-connector.txt",
+      "wiki_title": "Type 2 connector",
+      "source_url": "https://en.wikipedia.org/wiki/Type_2_connector",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "1137df5ef3a823f5630e6cece8dc6e262f4db7a23017a71f641aa7bc306f5946"
+    },
+    {
+      "doc_id": "wiki-north-american-charging-standard",
+      "title": "North American Charging Standard",
+      "kind": "wiki",
+      "file": "wiki/north-american-charging-standard.txt",
+      "wiki_title": "North American Charging Standard",
+      "source_url": "https://en.wikipedia.org/wiki/North_American_Charging_Standard",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "7ec3effe85aadb6204da18249f37da20ed236e15c0033d677c74103220ad8e71"
+    },
+    {
+      "doc_id": "wiki-battery-management-system",
+      "title": "Battery management system",
+      "kind": "wiki",
+      "file": "wiki/battery-management-system.txt",
+      "wiki_title": "Battery management system",
+      "source_url": "https://en.wikipedia.org/wiki/Battery_management_system",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "f166185a0a8ac850e196100d4d1495cba89149b14b328c2f506db6570a941212"
+    },
+    {
+      "doc_id": "wiki-electric-vehicle-battery",
+      "title": "Electric vehicle battery",
+      "kind": "wiki",
+      "file": "wiki/electric-vehicle-battery.txt",
+      "wiki_title": "Electric vehicle battery",
+      "source_url": "https://en.wikipedia.org/wiki/Electric_vehicle_battery",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "cb371d209767c23ecd2dcaf77d938458485f5f9376f2e669b1017feb680bc87d"
+    },
+    {
+      "doc_id": "wiki-lithium-ion-battery",
+      "title": "Lithium-ion battery",
+      "kind": "wiki",
+      "file": "wiki/lithium-ion-battery.txt",
+      "wiki_title": "Lithium-ion battery",
+      "source_url": "https://en.wikipedia.org/wiki/Lithium-ion_battery",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "e60e111fa46accf9d7f359ef6e6262fa5b675d18a5ebe639395680722c91655e"
+    },
+    {
+      "doc_id": "wiki-charging-station",
+      "title": "Charging station",
+      "kind": "wiki",
+      "file": "wiki/charging-station.txt",
+      "wiki_title": "Charging station",
+      "source_url": "https://en.wikipedia.org/wiki/Charging_station",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "dec583f7d5645fe10775eeb619c3d0534fbdc7c59a118f669f1abdde8fb9455d"
+    },
+    {
+      "doc_id": "wiki-traction-motor",
+      "title": "Traction motor",
+      "kind": "wiki",
+      "file": "wiki/traction-motor.txt",
+      "wiki_title": "Traction motor",
+      "source_url": "https://en.wikipedia.org/wiki/Traction_motor",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "b4dd08d76ebe9b8da03caad517a7cd3ed5ab45a57194a5885425c737add7b07d"
+    },
+    {
+      "doc_id": "wiki-vehicle-to-grid",
+      "title": "Vehicle-to-grid",
+      "kind": "wiki",
+      "file": "wiki/vehicle-to-grid.txt",
+      "wiki_title": "Vehicle-to-grid",
+      "source_url": "https://en.wikipedia.org/wiki/Vehicle-to-grid",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "d4a3295e3a25492f0de390c7b9b2c6538df09819d4e88f81f5898baf5e8c9ccb"
+    },
+    {
+      "doc_id": "wiki-power-inverter",
+      "title": "Power inverter",
+      "kind": "wiki",
+      "file": "wiki/power-inverter.txt",
+      "wiki_title": "Power inverter",
+      "source_url": "https://en.wikipedia.org/wiki/Power_inverter",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "a63a290275751390651c01033e8a7b7900a73aab842252e76f6467b993ed4613"
+    },
+    {
+      "doc_id": "wiki-wireless-power-transfer",
+      "title": "Wireless power transfer",
+      "kind": "wiki",
+      "file": "wiki/wireless-power-transfer.txt",
+      "wiki_title": "Wireless power transfer",
+      "source_url": "https://en.wikipedia.org/wiki/Wireless_power_transfer",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "46e50e8d8e4c2fa8626026c69362ee30b39d37efdf89be1483f09efc4efb6e1a"
+    },
+    {
+      "doc_id": "wiki-electric-car",
+      "title": "Electric car",
+      "kind": "wiki",
+      "file": "wiki/electric-car.txt",
+      "wiki_title": "Electric car",
+      "source_url": "https://en.wikipedia.org/wiki/Electric_car",
+      "license": "CC BY-SA 4.0 (Wikipedia contributors)",
+      "sha256": "22a7979a8c8952b1c8e0697d5cb909c8121dbf0951c76b42124d554c32c81e01"
+    }
+  ]
+}

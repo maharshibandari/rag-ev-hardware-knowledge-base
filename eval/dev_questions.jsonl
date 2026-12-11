@@ -1,0 +1,13 @@
+{"id": "d01", "question": "Which CHAdeMO protocol version first allowed the current to change dynamically during charging?", "answerable": true, "gold_doc": "wiki-chademo", "evidence": "Version 1.1 (2015)", "note": "dev: CHAdeMO versioning"}
+{"id": "d02", "question": "What is the inference latency per step of the neuromorphic battery management system?", "answerable": true, "gold_doc": "arxiv-2609.13506", "evidence": "Cycles per step", "note": "dev: nBMS latency"}
+{"id": "d03", "question": "What shape are the liquid-cooling channels in the compact hybrid thermal management system?", "answerable": true, "gold_doc": "arxiv-2412.00999", "evidence": "U-shaped liquid-cooling channels", "note": "dev: channel shape"}
+{"id": "d04", "question": "What is the DC input voltage range of the GaN multilevel inverter?", "answerable": true, "gold_doc": "arxiv-2405.11131", "evidence": "100V-150V", "note": "dev: inverter input range"}
+{"id": "d05", "question": "What does the J1772 proximity circuit prevent the driver from doing?", "answerable": true, "gold_doc": "wiki-sae-j1772", "evidence": "prevent driving away while connected", "note": "dev: proximity circuit"}
+{"id": "d06", "question": "Which aluminum structure is embedded with the phase change material for compactness?", "answerable": true, "gold_doc": "arxiv-2412.00999", "evidence": "aluminum foam", "note": "dev: PCM matrix"}
+{"id": "d07", "question": "What temperature range does the chosen phase change material match?", "answerable": true, "gold_doc": "arxiv-2412.00999", "evidence": "phase change temperature", "note": "dev: PCM temperature"}
+{"id": "d08", "question": "What does the CCS connector add to the AC connector it extends?", "answerable": true, "gold_doc": "wiki-combined-charging-system", "evidence": "two additional direct current (DC) contacts", "note": "dev: CCS pin addition"}
+{"id": "d09", "question": "What is the population of Hyderabad?", "answerable": false, "note": "dev unanswerable: demographics"}
+{"id": "d10", "question": "How do I apply for an EV subsidy in Telangana?", "answerable": false, "note": "dev unanswerable: policy process"}
+{"id": "d11", "question": "What are the 2026 Formula 1 hybrid power unit regulations?", "answerable": false, "note": "dev unanswerable: motorsport rules"}
+{"id": "d12", "question": "How much does a CHAdeMO retrofit kit cost?", "answerable": false, "note": "dev unanswerable: pricing"}
+{"id": "d13", "question": "Which cricket team won the 2025 IPL final?", "answerable": false, "note": "dev unanswerable: sports"}
